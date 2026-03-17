@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials/
+secrets/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+.next/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+.claude.json.local
+
+# n8n
+.n8n/
+n8n_backup/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
